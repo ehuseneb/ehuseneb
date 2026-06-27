@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Enb Hussen 👋
 
-<!--
-**ehuseneb/ehuseneb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Systems Graduate
 
-Here are some ideas to get you started:
+💻 Passionate about software development and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Python
+- Git & GitHub
+- Data Structures & Algorithms
+
+🚀 My Goal:
+To build real-world projects and become a skilled software engineer.
+
+## Technologies I'm Learning
+- Python
+- Java
+- C++
+- SQL
+- Git & GitHub
+
+## Connect With Me
+- Email: enebhussen99@gmail.com
